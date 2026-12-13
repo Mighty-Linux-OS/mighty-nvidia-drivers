@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=NVIDIA Drivers
+Name[es]=Controladores NVIDIA
+Comment=Detect your NVIDIA graphics card and install Debian's recommended driver
+Comment[es]=Detecta tu tarjeta NVIDIA e instala el controlador recomendado de Debian
+Exec=/usr/bin/python3 /usr/local/share/mighty/nvidia/mighty_nvidia.py
+Icon=mighty-nvidia
+Terminal=false
+Categories=System;Settings;
+StartupNotify=true

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN" "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <action id="org.mighty.nvidia.install">
+    <description>Install the Debian-recommended NVIDIA driver</description>
+    <description xml:lang="es">Instalar el controlador NVIDIA recomendado por Debian</description>
+    <message>Authentication is required to install the NVIDIA graphics driver</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin</allow_active></defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/local/lib/mighty/nvidia-helper</annotate>
+  </action>
+</policyconfig>
